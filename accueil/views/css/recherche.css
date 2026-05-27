@@ -1,0 +1,88 @@
+/* Fichier: recherche.css */
+
+/* Style de base */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* En-tête */
+header {
+    background-color: #0073e6;
+    color: white;
+    padding: 1em 0;
+    text-align: center;
+}
+
+/* Pied de page */
+footer {
+    background-color: #0073e6;
+    color: white;
+    padding: 1em 0;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+/* Section principale */
+main {
+    padding: 2em;
+}
+
+/* Section des résultats de recherche */
+main section {
+    background-color: #fff;
+    padding: 1em;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2em;
+}
+
+/* Titres des sections et des résultats */
+h2 {
+    color: #0073e6;
+    font-size: 1.5em;
+    margin-bottom: 1em;
+}
+
+h3 {
+    color: #0073e6;
+    font-size: 1.2em;
+    margin-bottom: 0.5em;
+}
+
+/* Paragraphes */
+p {
+    line-height: 1.6;
+    margin-bottom: 1em;
+}
+
+/* Styles pour les divs des résultats */
+main section div {
+    border-bottom: 1px solid #ddd;
+    padding: 1em 0;
+}
+
+main section div:last-child {
+    border-bottom: none;
+}
+
+/* Image des cours (si désactivé) */
+/*
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0.5em 0;
+}
+*/
+
+/* Aucun résultat */
+main section p {
+    color: #999;
+    font-style: italic;
+}

@@ -1,0 +1,134 @@
+/* revision.css */
+
+/* Style général de la page */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+
+/* Style pour le conteneur des flashcards */
+.flashcard-container {
+    width: 80%;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Style pour la liste des flashcards */
+.flashcard-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.flashcard-container li {
+    margin-bottom: 10px;/* reset des styles */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    /* styles de base */
+    body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        background-color: #f0f0f0;
+        padding: 20px;
+    }
+    
+    .flashcard-container {
+        max-width: 600px;
+        margin: 20px auto;
+        background-color: #fff;
+        padding: 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    
+    .flashcard {
+        background-color: #f9f9f9;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    
+    .flashcard h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+    
+    .flashcard form {
+        margin-top: 15px;
+    }
+    
+    .flashcard label {
+        font-weight: bold;
+    }
+    
+    .flashcard input[type="text"] {
+        width: 100%;
+        padding: 8px;
+        font-size: 16px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        margin-top: 5px;
+    }
+    
+    .flashcard input[type="submit"] {
+        background-color: #FF7A5A;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+        margin-top: 10px;
+    }
+    
+    .flashcard input[type="submit"]:hover {
+        background-color: #FF7A5A;
+    }
+    
+    /* styles pour la réponse vérifiée */
+    .correct-answer {
+        color: green;
+    }
+    
+    /* styles pour la réponse incorrecte */
+    .incorrect-answer {
+        color: red;
+    }
+    
+    padding: 10px;
+    background-color: #e9ecef;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.flashcard-container li a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+.flashcard-container li a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .flashcard-container {
+        width: 95%;
+        padding: 10px;
+    }
+}

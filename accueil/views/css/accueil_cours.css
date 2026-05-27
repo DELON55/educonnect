@@ -1,0 +1,116 @@
+/* Container */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    padding: 20px;
+}
+
+/* Cours */
+.cours {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cours h3 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.cours p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.cours img.image-cours {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* Form */
+.cours form {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.cours button {
+    background-color: #FF7A5A;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.cours button:hover {
+    background-color: #FF7A5A;
+}
+
+/* Header welcome message */
+header {
+    background-color: #f8f8f8;
+    padding: 10px 0;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    margin: 0;
+}
+
+h2 {
+    text-align:center;
+}
+/* Navigation link to followed courses */
+nav {
+    text-align: center;
+    margin-top: 20px;
+}
+
+nav a {
+    color: #FF7A5A;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Styles de pagination */
+.pagination {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.pagination a, .pagination span {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 8px 16px;
+    color: #FF7A5A;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 1px solid #FF7A5A;
+}
+
+.pagination a:hover {
+    background-color: #FF7A5A;
+    color: white;
+}
+
+.pagination .current-page {
+    background-color: #FF7A5A;
+    color: white;
+    border: 1px solid #FF7A5A;
+}

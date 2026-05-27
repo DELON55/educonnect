@@ -1,0 +1,68 @@
+/* voir_cards.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.navbar {
+    overflow: hidden;
+    background-color: #333;
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+.flashcard-container {
+    margin: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.flashcard-container h2 {
+    margin-top: 0;
+}
+
+.flashcard-container ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.flashcard-container li {
+    background-color: #e7e7e7;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.flashcard-container li a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+}
+
+.flashcard-container li:hover {
+    background-color: #d7d7d7;
+}

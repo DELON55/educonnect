@@ -1,0 +1,56 @@
+/* Styles de base pour les boutons */
+button {
+    background-color: #030369; /* Vert */
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px 0;
+    cursor: pointer;
+    border-radius: 8px;
+    transition-duration: 0.4s; /* Transition douce pour le hover */
+    width: 100%; /* Largeur pour remplir le conteneur */
+}
+
+/* Effet au survol (hover) */
+button:hover {
+    background-color: white;
+    color: #FF7A5A;
+    border: 2px solid #030369;
+}
+
+/* Styles spécifiques pour les différents boutons */
+button:nth-of-type(1) {
+    background-color: #030369; /* Bleu */
+}
+
+button:nth-of-type(2) {
+    background-color: #030369; /* Rouge */
+}
+
+button:nth-of-type(3) {
+    background-color: #030369; /* Orange */
+}
+
+button:nth-of-type(4) {
+    background-color: #030369; /* Violet */
+}
+
+/* Styles pour le conteneur des boutons */
+.button-container {
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}

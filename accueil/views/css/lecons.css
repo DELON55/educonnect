@@ -1,0 +1,100 @@
+/* Reset de base pour le style */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Style général pour le corps de la page */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f2f2f2;
+  margin: 20px;
+}
+
+/* Style pour le header */
+.header {
+  background-color: #000079;
+  color: #FF7A5A;
+  text-align: center;
+  padding: 10px;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+/* Style pour la barre de navigation */
+.navbar {
+  background-color: #030369;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.navbar a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  background-color: #FF7A5A;
+  color: #ffffff;
+}
+
+/* Style pour la section principale des leçons */
+.container {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px hsla(29, 100%, 50%, 0.429);
+}
+
+.container h2 {
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+}
+
+.container h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+/* Style pour la liste des leçons */
+.lecons-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.lecon {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.lecon h4 {
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.lecon p {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #000079;
+}
+
+.lecon a {
+  color: #FF7A5A;
+  text-decoration: none;
+}
+
+.lecon a:hover {
+  text-decoration: underline;
+}

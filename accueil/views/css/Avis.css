@@ -1,0 +1,25 @@
+
+.commentaire-container {
+    margin-top: 20px;
+}
+
+
+.commentaire {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.commentaire h3 {
+    font-size: 18px;
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.commentaire p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666;
+}

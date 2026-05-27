@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+.header {
+    background-color: #030369;
+    color: #FF7A5A;
+    padding: 20px 0;
+    text-align: center;
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #060660;
+}
+.navbar a {
+    padding: 14px 20px;
+    display: block;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+.navbar a:hover {
+    background-color: #FF7A5A;
+    color: black;
+}
+
+.navbar a.active {
+    background-color: #FF7A5A;
+    color: black;
+}
+
+.navbar a.active:hover {
+    background-color: rgba(213, 139, 117, 0.6);
+    color: black;
+}
+
+.content {
+    padding: 20px;
+}
+.section-title {
+    margin: 20px 0;
+    font-size: 24px;
+    color: #030369;
+}
+.courses-container, .revision-methods-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.card {
+    border: 1px solid #03036978;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 16px;
+    text-align: center;
+    box-shadow: 0 2px 4px #00000041;
+    width: 220px;
+    background-color: #ffffff82;
+}
+.card h2 {
+    font-size: 18px;
+    margin: 8px 0;
+    color: #030369;
+}
+.card p {
+    font-size: 14px;
+    color: #000000;
+}
+.card a {
+    text-decoration: none;
+    color: #FF7A5A;
+    font-size: 14px;
+}
+.card a:hover {
+    text-decoration: underline;
+}
+

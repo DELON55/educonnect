@@ -1,0 +1,115 @@
+/* Styles généraux */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #FF7A5A;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #030369;
+    color: #FFFFFF;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.nav-links li {
+    position: relative;
+    margin-right: 20px;
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+}
+
+.nav-links .dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.nav-links .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #030369;
+    padding: 0;
+    list-style: none;
+    margin: 0;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+}
+
+.nav-links .dropdown-menu li {
+    width: 200px;
+}
+
+.nav-links .dropdown-menu a {
+    padding: 10px;
+    color: #FFFFFF;
+}
+
+.nav-links .dropdown-menu a:hover {
+    background-color: #FF7A5A;
+}
+
+/* Section héro */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #030369;
+    color: #FFFFFF;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 0 0 20px;
+}
+
+.hero p {
+    font-size: 24px;
+    margin: 0 0 30px;
+}
+
+.hero .btn {
+    background-color: #FF7A5A;
+    color: #FFFFFF;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.hero .btn:hover {
+    background-color: #ffffff;
+    color: #FF7A5A;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #030369;
+    color: #FFFFFF;
+}

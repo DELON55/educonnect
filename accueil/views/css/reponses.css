@@ -1,0 +1,92 @@
+/* reset des marges et des paddings pour tous les éléments */
+html, body {
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* style de base pour le corps du document */
+  body {
+    font-family: Arial, sans-serif; /* police de caractères par défaut */
+    background-color: #f0f0f0; /* couleur de fond */
+  }
+  
+  /* style pour le titre de la page */
+  h1 {
+    text-align: center; /* centrage du texte */
+    color: #333; /* couleur du texte */
+  }
+  
+  /* style pour les liens */
+  a {
+    color: #FF7A5A; /* couleur des liens */
+    text-decoration: none; /* pas de soulignement par défaut */
+  }
+  
+  a:hover {
+    text-decoration: underline; /* soulignement au survol */
+  }
+  
+  /* style pour les sections */
+  section {
+    margin: 20px auto; /* marge extérieure automatique */
+    padding: 20px; /* remplissage intérieur */
+    background-color: #fff; /* couleur de fond */
+    border: 1px solid #ccc; /* bordure grise */
+    border-radius: 5px; /* coins arrondis */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* ombre légère */
+  }
+  
+  /* style pour les paragraphes */
+  p {
+    line-height: 1.6; /* hauteur de ligne */
+    margin-bottom: 15px; /* marge basse */
+  }
+  
+  /* style pour les éléments de liste */
+  ul, ol {
+    margin-bottom: 15px; /* marge basse */
+  }
+  
+  /* style pour les formulaires */
+  form {
+    margin-bottom: 20px; /* marge basse */
+  }
+  
+  input[type="text"], input[type="email"], textarea {
+    width: 100%; /* largeur pleine */
+    padding: 10px; /* remplissage intérieur */
+    margin-bottom: 10px; /* marge basse */
+    border: 1px solid #ccc; /* bordure grise */
+    border-radius: 3px; /* coins arrondis */
+  }
+  
+  input[type="submit"] {
+    background-color: #FF7A5A; /* couleur de fond des boutons */
+    color: #fff; /* couleur du texte des boutons */
+    border: none; /* pas de bordure */
+    padding: 10px 20px; /* remplissage intérieur */
+    cursor: pointer; /* curseur pointer au survol */
+    border-radius: 3px; /* coins arrondis */
+  }
+  
+  input[type="submit"]:hover {
+    background-color: #FF7A5A; /* couleur de fond des boutons au survol */
+  }
+  
+  /* style pour les tables */
+  table {
+    width: 100%; /* largeur pleine */
+    border-collapse: collapse; /* fusion des bordures de cellule */
+    margin-bottom: 15px; /* marge basse */
+  }
+  
+  th, td {
+    border: 1px solid #ccc; /* bordure grise */
+    padding: 8px; /* remplissage intérieur */
+    text-align: left; /* alignement à gauche */
+  }
+  
+  th {
+    background-color: #f2f2f2; /* couleur de fond pour les en-têtes de colonne */
+  }
+  
